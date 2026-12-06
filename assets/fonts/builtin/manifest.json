@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "fonts": [
+    {
+      "font_id": "noto_sans_sc",
+      "filename": "NotoSansSC-Bold.otf",
+      "size_bytes": 8543168,
+      "sha256": "c6cb5a93abaa9edc8ee7463b7ebb7f42d618d40e6ed2f7a5371c97b0b64767c0",
+      "urls": [
+        "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/SubsetOTF/SC/NotoSansSC-Bold.otf",
+        "https://cdn.jsdelivr.net/gh/notofonts/noto-cjk@main/Sans/SubsetOTF/SC/NotoSansSC-Bold.otf"
+      ],
+      "archive_member": null,
+      "upstream_repo": "https://github.com/notofonts/noto-cjk",
+      "license": "SIL OFL 1.1"
+    },
+    {
+      "font_id": "noto_serif_sc",
+      "filename": "NotoSerifSC-SemiBold.otf",
+      "size_bytes": 11771476,
+      "sha256": "517d9736136b3b4e9aea742a7e1acda1922aea91a4425bd8db79281934055bf5",
+      "urls": [
+        "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Serif/SubsetOTF/SC/NotoSerifSC-SemiBold.otf",
+        "https://cdn.jsdelivr.net/gh/notofonts/noto-cjk@main/Serif/SubsetOTF/SC/NotoSerifSC-SemiBold.otf"
+      ],
+      "archive_member": null,
+      "upstream_repo": "https://github.com/notofonts/noto-cjk",
+      "license": "SIL OFL 1.1"
+    },
+    {
+      "font_id": "lxgw_wenkai",
+      "filename": "LXGWWenKai-Medium.ttf",
+      "size_bytes": 25800076,
+      "sha256": "f4b8a34d1f838fe411540cb7c97b1c384ac9738a876c4104500bc42508b2312a",
+      "urls": [
+        "https://github.com/lxgw/LxgwWenKai/releases/download/v1.530/LXGWWenKai-Medium.ttf"
+      ],
+      "archive_member": null,
+      "upstream_repo": "https://github.com/lxgw/LxgwWenKai",
+      "license": "SIL OFL 1.1"
+    },
+    {
+      "font_id": "smiley_sans",
+      "filename": "SmileySans-Oblique.ttf",
+      "size_bytes": 2629764,
+      "sha256": "b447d7e781f08bc95c4c9f23ba71ed2b8ebb639aa7184485c71c4ca5afcd25c4",
+      "urls": [
+        "https://github.com/atelier-anchor/smiley-sans/releases/download/v2.0.1/smiley-sans-v2.0.1.zip"
+      ],
+      "archive_member": "SmileySans-Oblique.ttf",
+      "upstream_repo": "https://github.com/atelier-anchor/smiley-sans",
+      "license": "SIL OFL 1.1"
+    },
+    {
+      "font_id": "ma_shan_zheng",
+      "filename": "MaShanZheng-Regular.ttf",
+      "size_bytes": 5857936,
+      "sha256": "6d2546bb189c732a8ca29af9e22457b152387d158aa459e4ac2ce1e51788b7fb",
+      "urls": [
+        "https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf",
+        "https://cdn.jsdelivr.net/gh/google/fonts@main/ofl/mashanzheng/MaShanZheng-Regular.ttf"
+      ],
+      "archive_member": null,
+      "upstream_repo": "https://github.com/google/fonts/tree/main/ofl/mashanzheng",
+      "license": "SIL OFL 1.1"
+    }
+  ]
+}
